@@ -1,0 +1,133 @@
+{
+    "name": "Rout Ext",
+    "badgeLabel": "Ifan",
+    "signingKey": "d085730c6b5d137ee22566e114b4f31ee2351f2d8b6598f5f61d0a2960553145",
+    "contact": {
+        "website": "https://github.com/IfanID/rout-ext-source",
+        "discord": null
+    },
+    "extensionList": {
+        "extensions": [
+            {
+                "name": "BacaKomik",
+                "packageName": "com.rout.ext.id.bacakomik",
+                "resources": {
+                    "apkUrl": "https://ifanid.github.io/rout-ext/apk/rout-id.bacakomik-v1.6.5.apk",
+                    "iconUrl": "https://ifanid.github.io/rout-ext/icon/id.bacakomik.png"
+                },
+                "extensionLib": "1.6",
+                "versionCode": "106005",
+                "versionName": "1.6.5",
+                "contentWarning": "CONTENT_WARNING_SAFE",
+                "sources": [
+                    {
+                        "id": "4383360263234319058",
+                        "name": "BacaKomik",
+                        "language": "id",
+                        "homeUrl": "https://bacakomik.my"
+                    }
+                ]
+            },
+            {
+                "name": "Kiryuu",
+                "packageName": "com.rout.ext.id.kiryuu",
+                "resources": {
+                    "apkUrl": "https://ifanid.github.io/rout-ext/apk/rout-id.kiryuu-v1.6.61.apk",
+                    "iconUrl": "https://ifanid.github.io/rout-ext/icon/id.kiryuu.png"
+                },
+                "extensionLib": "1.6",
+                "versionCode": "106061",
+                "versionName": "1.6.61",
+                "contentWarning": "CONTENT_WARNING_MIXED",
+                "sources": [
+                    {
+                        "id": "3639673976007021338",
+                        "name": "Kiryuu",
+                        "language": "id",
+                        "homeUrl": "https://v7.kiryuu.to"
+                    }
+                ]
+            },
+            {
+                "name": "Komiku",
+                "packageName": "com.rout.ext.id.komiku",
+                "resources": {
+                    "apkUrl": "https://ifanid.github.io/rout-ext/apk/rout-id.komiku-v1.6.4.apk",
+                    "iconUrl": "https://ifanid.github.io/rout-ext/icon/id.komiku.png"
+                },
+                "extensionLib": "1.6",
+                "versionCode": "106004",
+                "versionName": "1.6.4",
+                "contentWarning": "CONTENT_WARNING_SAFE",
+                "sources": [
+                    {
+                        "id": "4838485846640015979",
+                        "name": "Komiku",
+                        "language": "id",
+                        "homeUrl": "https://komiku.org"
+                    }
+                ]
+            },
+            {
+                "name": "Shinigami",
+                "packageName": "com.rout.ext.id.shinigami",
+                "resources": {
+                    "apkUrl": "https://ifanid.github.io/rout-ext/apk/rout-id.shinigami-v1.6.86.apk",
+                    "iconUrl": "https://ifanid.github.io/rout-ext/icon/id.shinigami.png"
+                },
+                "extensionLib": "1.6",
+                "versionCode": "106086",
+                "versionName": "1.6.86",
+                "contentWarning": "CONTENT_WARNING_SAFE",
+                "sources": [
+                    {
+                        "id": "3411809758861089969",
+                        "name": "Shinigami",
+                        "language": "id",
+                        "homeUrl": "https://s1.shinigami.mx"
+                    }
+                ]
+            },
+            {
+                "name": "Soul Scans",
+                "packageName": "com.rout.ext.id.soulscans",
+                "resources": {
+                    "apkUrl": "https://ifanid.github.io/rout-ext/apk/rout-id.soulscans-v1.6.9.apk",
+                    "iconUrl": "https://ifanid.github.io/rout-ext/icon/id.soulscans.png"
+                },
+                "extensionLib": "1.6",
+                "versionCode": "106009",
+                "versionName": "1.6.9",
+                "contentWarning": "CONTENT_WARNING_SAFE",
+                "sources": [
+                    {
+                        "id": "8061354444776372735",
+                        "name": "Soul Scans",
+                        "language": "id",
+                        "homeUrl": "https://s2.soulscans.fit"
+                    }
+                ]
+            },
+            {
+                "name": "VoraToon",
+                "packageName": "com.rout.ext.id.voratoon",
+                "resources": {
+                    "apkUrl": "https://ifanid.github.io/rout-ext/apk/rout-id.voratoon-v1.6.92.apk",
+                    "iconUrl": "https://ifanid.github.io/rout-ext/icon/id.voratoon.png"
+                },
+                "extensionLib": "1.6",
+                "versionCode": "106092",
+                "versionName": "1.6.92",
+                "contentWarning": "CONTENT_WARNING_SAFE",
+                "sources": [
+                    {
+                        "id": "972717448578983812",
+                        "name": "VoraToon",
+                        "language": "id",
+                        "homeUrl": "https://voratoon.co"
+                    }
+                ]
+            }
+        ]
+    }
+}
