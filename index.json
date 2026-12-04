@@ -49,6 +49,26 @@
                 ]
             },
             {
+                "name": "Komikcast",
+                "packageName": "com.rout.ext.id.komikcast",
+                "resources": {
+                    "apkUrl": "https://ifanid.github.io/rout-ext/apk/rout-id.komikcast-v1.6.1.apk",
+                    "iconUrl": "https://ifanid.github.io/rout-ext/icon/id.komikcast.png"
+                },
+                "extensionLib": "1.6",
+                "versionCode": "106001",
+                "versionName": "1.6.1",
+                "contentWarning": "CONTENT_WARNING_MIXED",
+                "sources": [
+                    {
+                        "id": "3287189578835787457",
+                        "name": "Komikcast",
+                        "language": "id",
+                        "homeUrl": "https://v2.komikcast.ac"
+                    }
+                ]
+            },
+            {
                 "name": "Komiku",
                 "packageName": "com.rout.ext.id.komiku",
                 "resources": {
