@@ -92,12 +92,12 @@
                 "name": "Shinigami",
                 "packageName": "com.rout.ext.id.shinigami",
                 "resources": {
-                    "apkUrl": "https://ifanid.github.io/rout-ext/apk/rout-id.shinigami-v1.6.86.apk",
+                    "apkUrl": "https://ifanid.github.io/rout-ext/apk/rout-id.shinigami-v1.6.87.apk",
                     "iconUrl": "https://ifanid.github.io/rout-ext/icon/id.shinigami.png"
                 },
                 "extensionLib": "1.6",
-                "versionCode": "106086",
-                "versionName": "1.6.86",
+                "versionCode": "106087",
+                "versionName": "1.6.87",
                 "contentWarning": "CONTENT_WARNING_SAFE",
                 "sources": [
                     {
