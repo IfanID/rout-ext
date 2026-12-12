@@ -1,7 +1,10 @@
 # Rout Ext — repo ekstensi
 
-Repo ekstensi Komikku/Mihon untuk sumber Indonesia: **BacaKomik**, **Komiku**, **Shinigami**,
-dan **VoraToon**.
+Repo ekstensi Komikku/Mihon untuk 7 sumber Indonesia: **BacaKomik**, **Kiryuu**, **Komikcast**,
+**Komiku**, **Shinigami**, **Soul Scans**, dan **VoraToon**.
+
+Kiryuu dan Komikcast ditandai `ContentWarning.MIXED`, jadi keduanya hanya tampil bila opsi
+menampilkan sumber NSFW diaktifkan di pengaturan aplikasi.
 
 ## Tambah di Komikku/Mihon
 
